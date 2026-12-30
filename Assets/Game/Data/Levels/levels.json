@@ -1,0 +1,433 @@
+{
+  "Version": 1,
+  "Levels": [
+    {
+      "DisplayName": "把路拉直",
+      "ShapeRows": [
+        "SSS",
+        "SSS",
+        "SSS"
+      ],
+      "RotationRows": [
+        "000",
+        "000",
+        "000"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 1,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "第一次转弯",
+      "ShapeRows": [
+        "SSS",
+        "SCS",
+        "SSS"
+      ],
+      "RotationRows": [
+        "010",
+        "210",
+        "000"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 1,
+      "ExitRow": 0,
+      "ExitSide": "Up",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "小巷拐弯",
+      "ShapeRows": [
+        "CST",
+        "CSS",
+        "XCS"
+      ],
+      "RotationRows": [
+        "303",
+        "220",
+        "012"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 0,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "穿过街角",
+      "ShapeRows": [
+        "XSC",
+        "CCX",
+        "XSS"
+      ],
+      "RotationRows": [
+        "103",
+        "231",
+        "111"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 1,
+      "ExitRow": 2,
+      "ExitSide": "Down",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "花园小径",
+      "ShapeRows": [
+        "CSS",
+        "CCT",
+        "CST"
+      ],
+      "RotationRows": [
+        "020",
+        "333",
+        "121"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 2,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "水管迷宫",
+      "ShapeRows": [
+        "CSC",
+        "CST",
+        "CTT"
+      ],
+      "RotationRows": [
+        "230",
+        "130",
+        "031"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 0,
+      "ExitSide": "Up",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "赶在天黑前",
+      "ShapeRows": [
+        "CCC",
+        "SCT",
+        "CTC"
+      ],
+      "RotationRows": [
+        "023",
+        "031",
+        "222"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 0,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 2,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "旧城回路",
+      "ShapeRows": [
+        "TXS",
+        "SSC",
+        "TSC"
+      ],
+      "RotationRows": [
+        "221",
+        "003",
+        "330"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 0,
+      "ExitRow": 2,
+      "ExitSide": "Down",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "新区开幕",
+      "ShapeRows": [
+        "CTXC",
+        "CCCS",
+        "SXTC",
+        "TCCS"
+      ],
+      "RotationRows": [
+        "2023",
+        "2200",
+        "1101",
+        "1202"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 2,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "十字路口",
+      "ShapeRows": [
+        "CTTT",
+        "STCC",
+        "CTST",
+        "SXSC"
+      ],
+      "RotationRows": [
+        "3331",
+        "2002",
+        "0011",
+        "2302"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 1,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "环城北路",
+      "ShapeRows": [
+        "SCCC",
+        "CCXT",
+        "CCSX",
+        "TTCC"
+      ],
+      "RotationRows": [
+        "1021",
+        "3131",
+        "2023",
+        "2231"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 0,
+      "ExitSide": "Up",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "地铁施工",
+      "ShapeRows": [
+        "STXC",
+        "SXXS",
+        "CSST",
+        "TCCS"
+      ],
+      "RotationRows": [
+        "2100",
+        "1201",
+        "3100",
+        "2022"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 3,
+      "ExitSide": "Down",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "夜市小巷",
+      "ShapeRows": [
+        "SXCS",
+        "CCTX",
+        "SCST",
+        "CSXC"
+      ],
+      "RotationRows": [
+        "1122",
+        "3301",
+        "1000",
+        "1022"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 0,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "高架桥下",
+      "ShapeRows": [
+        "SSCT",
+        "SXCC",
+        "CSCS",
+        "TSXC"
+      ],
+      "RotationRows": [
+        "0020",
+        "3111",
+        "3230",
+        "1210"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 0,
+      "ExitSide": "Up",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "迷宫深处",
+      "ShapeRows": [
+        "SCSC",
+        "SCTC",
+        "SSCX",
+        "SCSC"
+      ],
+      "RotationRows": [
+        "0233",
+        "0103",
+        "2233",
+        "2201"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 1,
+      "ExitRow": 3,
+      "ExitSide": "Down",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "风暴前夜",
+      "ShapeRows": [
+        "SCCT",
+        "XCCS",
+        "TCTS",
+        "CSTC"
+      ],
+      "RotationRows": [
+        "2221",
+        "1203",
+        "1233",
+        "1131"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 3,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "城市心脏",
+      "ShapeRows": [
+        "TCTC",
+        "CCCS",
+        "SSCS",
+        "SSXC"
+      ],
+      "RotationRows": [
+        "3103",
+        "0133",
+        "2221",
+        "2001"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 1,
+      "EntranceSide": "Left",
+      "ExitColumn": 2,
+      "ExitRow": 3,
+      "ExitSide": "Down",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "黎明之前",
+      "ShapeRows": [
+        "XCST",
+        "CSSS",
+        "CCTC",
+        "CCCC"
+      ],
+      "RotationRows": [
+        "2333",
+        "0013",
+        "3002",
+        "2021"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 3,
+      "ExitRow": 2,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "五环之外",
+      "ShapeRows": [
+        "TSXCT",
+        "SCSCC",
+        "CCCCS",
+        "CSCSS",
+        "CSSTS"
+      ],
+      "RotationRows": [
+        "02112",
+        "32002",
+        "01013",
+        "33103",
+        "22133"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 4,
+      "ExitRow": 2,
+      "ExitSide": "Right",
+      "RotationBudget": 3
+    },
+    {
+      "DisplayName": "回家的路",
+      "ShapeRows": [
+        "CXCTS",
+        "SCCCC",
+        "CTSSC",
+        "SCCSS",
+        "SXTCS"
+      ],
+      "RotationRows": [
+        "23213",
+        "32030",
+        "01323",
+        "20321",
+        "30212"
+      ],
+      "EntranceColumn": 0,
+      "EntranceRow": 2,
+      "EntranceSide": "Left",
+      "ExitColumn": 4,
+      "ExitRow": 0,
+      "ExitSide": "Up",
+      "RotationBudget": 3
+    }
+  ]
+}
